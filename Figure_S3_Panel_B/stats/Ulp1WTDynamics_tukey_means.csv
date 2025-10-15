@@ -1,0 +1,5 @@
+"","variable","Marker1","Marker2","Time.point","estimate","conf.low","conf.high","adj.p.value","adj.p.signif"
+"1","NE.average.bymean","Pom34-GFP","Ulp1-GFP","Anaphase",-0.0446666666666664,-0.0757782454085038,-0.013555087924829,0.0107798647826298,"*"
+"2","NE.average.bymean","Pom34-GFP","Nup60-GFP","Anaphase",-0.137333333333333,-0.16844491207517,-0.106221754591496,2.4627327923854e-05,"****"
+"3","NE.average.bymean","Pom34-GFP","Ulp1-GFP","Post",-0.0236666666666666,-0.079716550176805,0.0323832168434718,0.447505279987425,"ns"
+"4","NE.average.bymean","Pom34-GFP","Nup60-GFP","Post",-0.133666666666667,-0.189716550176805,-0.0776167831565282,0.000812868286844459,"***"

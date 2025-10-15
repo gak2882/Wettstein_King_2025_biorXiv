@@ -1,0 +1,13 @@
+﻿,Time.point,Sample,Replicate,Fail_rate
+1,Appearance,WT,1,1.923
+2,Appearance,WT,2,10.606
+3,Appearance,WT,3,2.273
+4,Appearance,Nup60-delete,1,6.154
+5,Appearance,Nup60-delete,2,7.031
+6,Appearance,Nup60-delete,3,3.125
+7,Disappearance,WT,1,3.922
+8,Disappearance,WT,2,5.085
+9,Disappearance,WT,3,3.876
+10,Disappearance,Nup60-delete,1,27.869
+11,Disappearance,Nup60-delete,2,20.168
+12,Disappearance,Nup60-delete,3,18.548
